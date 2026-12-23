@@ -29,11 +29,7 @@ Note: Compass radius is not 80 blocks.
 
 # Known Bugs:
 
-Armor Trims: armor trims will show over Power Armor, while still rendering Power Armor underneath. I don't know when i will get to fixing it.
-
-Audio: Audio is known to glitch at some points.
-
-Music: If playing muisc in a jukebox, if you play on the Radio, it will cut out, and wont start again after stopping Radio until you put in the Disc again.
+UI may vary with GUI scale and WIndow Scale.
 
 # Credits:
 
