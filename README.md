@@ -6,11 +6,13 @@ Download the .jar file from the "Releases" tab and put it in your Minecraft Mods
 To use, name a Netherite Helmet "T-60b"
 
 # Keybinds:
-"V" Turns on headlamp
+"V" Turns on Headlamp
 
-"B" opens Pip-Boy
+"B" Opens Pip-Boy
 
-"K" opens Waypoint screen
+"K" Opens Waypoint Screen
+
+"H" Toggle HUD
 
 Hold or Toggle "Shift" turns on VATS
 
@@ -24,6 +26,8 @@ Waypoints: A screen where you can add a waypoint. How this works is, you type th
 VATS: Shows mobs within 80 blocks. Puts brackets on any mob within the radius, can be used for PVP. Also integrates with the compass, by showing little markers on the compass of mobs.
 
 Power Armor: Textures will be shown for each piece of Netherite Armor named "T-60b"
+
+Ranger Armor: Textures will be shown for each piece of any Armor containing "ranger" in its name. As well as: helemt containing "ranger", "old", and "hat" making it the old hat, and "ranger", "hat" making it the new hat.
 
 Note: Compass radius is not 80 blocks.
 
