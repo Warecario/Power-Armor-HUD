@@ -33,10 +33,12 @@ Note: Compass radius is not 80 blocks.
 
 # Known Bugs:
 
-UI may vary with GUI scale and WIndow Scale.
+None that I know of.
 
 # Credits:
 
 This was made for a Minecraft Server clan thats theme is Fallout.
+
+That one guy that made the Ranger armor textures for that OptiFine pack that I can't remember the name of.
 
 All credits to Fallout and Bethesda Studios.
